@@ -11,7 +11,7 @@ This project analyzes the delivery operations of a global e-commerce company man
 # Visuals:
 
 # Profitability Distribution
-![Visual Preview](Python/Visuals/profitability_distribn.png)
+![Visual Preview](Python/Visuals/profitablity_distribn.png)
 # Delay Distribution and Profit Analysis
 ![Visual Preview](Python/Visuals/delay_distribution-profit_analysis.png)
 # Bottleneck Detection

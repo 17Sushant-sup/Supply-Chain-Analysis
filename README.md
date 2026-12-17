@@ -8,9 +8,15 @@ This project analyzes the delivery operations of a global e-commerce company man
 • Business Risk: Persistent late deliveries pose both a significant financial drain and a major customer experience risk.\
 • Predictive Modeling: A Random Forest Classifier achieved 74% accuracy in proactively identifying at-risk orders before they become late.\
 
-# Visuals
-![Visual Preview](.png)
-![Visual Preview](.png)
-![Visual Preview](.png)
-![Visual Preview](.png)
-![Visual Preview](.png)
+# Visuals:
+
+# Profitability Distribution
+![Visual Preview](Python/Visuals/profitability_distribn.png)
+# Delay Distribution and Profit Analysis
+![Visual Preview](Python/Visuals/delay_distribution-profit_analysis.png)
+# Bottleneck Detection
+![Visual Preview](Python/Visuals/bottleneck_detection.png)
+# Time Based Analysis
+![Visual Preview](Python/Visuals/Time_Based_analysis.png)
+# Root Cause Analysis
+![Visual Preview](Python/Visuals/Root_cause_analysis.png)
